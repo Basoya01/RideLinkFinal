@@ -1,6 +1,6 @@
 # RideLink
 
-**RideLink** is a native Kotlin Android application that integrates **Google Maps Navigation SDK** and securely mirrors live turn-by-turn navigation to a secondary Android device over local Wi-Fi or mobile hotspot—simulating a connected vehicle instrument cluster or infotainment display.
+**RideLink** is a native Kotlin Android application that integrates **Google Maps Navigation SDK** and securely mirrors live turn-by-turn navigation to a secondary Android device over Wifi Direct & BLE —simulating a connected vehicle instrument cluster or infotainment display.
 
 > **Core Architectural Principle:** Navigation is the primary system; mirroring is an isolated secondary capability. Even if the secondary display disconnects, Wi-Fi drops, or screen capture is revoked, active GPS turn-by-turn guidance continues uninterrupted on the primary device.
 
