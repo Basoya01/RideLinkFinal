@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Enforces encrypted transport strictly: cleartext HTTP is disabled globally.
+  Peer-to-peer mirroring sockets use strict Mutual-TLS 1.3 with X.509 SHA-256 certificate pinning.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer wireless cluster link arc -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M39,31 Q54,19 69,31"
+        android:strokeColor="#FF34D399"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Inner wireless cluster link arc -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M45,36.5 Q54,29 63,36.5"
+        android:strokeColor="#FF38BDF8"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6" />
+
+    <!-- Navigation guidance arrow (right deep-sky facet) -->
+    <path
+        android:fillColor="#FF0284C7"
+        android:pathData="M54,41 L73,77 L54,68 L35,77 Z" />
+
+    <!-- Navigation guidance arrow (left bright-cyan specular facet) -->
+    <path
+        android:fillColor="#FF38BDF8"
+        android:pathData="M54,41 L54,68 L35,77 Z" />
+
+    <!-- Subtle highlight spine along arrow nose -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,42 L54,67"
+        android:strokeColor="#66E0F2FE"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.2" />
+</vector>

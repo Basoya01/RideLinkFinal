@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash matches #F4F6F9 daylight canvas so only the RideLink launch animation renders -->
+    <style name="Theme.RideLink" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">#F4F6F9</item>
+        <item name="android:windowSplashScreenBackground">#F4F6F9</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">0</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>

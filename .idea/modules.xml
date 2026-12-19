@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/RideLink.iml" filepath="$PROJECT_DIR$/.idea/RideLink.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/build/kspCaches/debug/debug.iml" filepath="$PROJECT_DIR$/RideLink/app/build/kspCaches/debug/debug.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/build/generated/ksp/debug/debug2.iml" filepath="$PROJECT_DIR$/RideLink/app/build/generated/ksp/debug/debug2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/build/generated/source/generated.iml" filepath="$PROJECT_DIR$/RideLink/app/build/generated/source/generated.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/src/main/main.iml" filepath="$PROJECT_DIR$/RideLink/app/src/main/main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/build/kspCaches/release/release.iml" filepath="$PROJECT_DIR$/RideLink/app/build/kspCaches/release/release.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/build/generated/ksp/release/release2.iml" filepath="$PROJECT_DIR$/RideLink/app/build/generated/ksp/release/release2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RideLink/app/src/test/test.iml" filepath="$PROJECT_DIR$/RideLink/app/src/test/test.iml" />
+    </modules>
+  </component>
+</project>
