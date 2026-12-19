@@ -283,7 +283,3 @@ The JVM test suite covers protocol framing, BLE bootstrap validation, pairing se
 - Instrumentation tests for two-device BLE, Wi-Fi Direct, mutual-TLS, and screen-off capture behavior.
 - Baseline profiles and macrobenchmarks for the Compose and capture pipelines.
 
-## Related design documents
-
-- [Technical design](docs/TECHNICAL_DESIGN.md)
-- [Engineering write-ups](docs/ENGINEERING_WRITEUPS.md)
